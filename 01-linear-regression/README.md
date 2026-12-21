@@ -1,71 +1,68 @@
-# Linear Regression: Predicting Math Scores
+# Linear Regression & Polynomial Regression
 
 ## Overview
 
-This project explores linear regression and polynomial regression using Python and scikit-learn. The goal was to see whether students' reading scores could be used to predict their math scores and compare how different regression models perform.
+My first machine learning project! I used Python and scikit-learn to explore linear regression and polynomial regression by predicting students' math scores based on their reading scores.
 
-I experimented with regular linear regression and polynomial regression with degrees 2 through 6 to see how changing model complexity affects prediction accuracy.
+The main goal was to understand how regression models work, how to evaluate their performance, and whether increasing model complexity actually improves predictions.
 
 ## Dataset
 
-The dataset contains 1,000 student records with 8 columns, including:
+The dataset contains 1,000 student records with information about their demographics, education background, and test scores.
 
-- Gender
-- Race/ethnicity
-- Parental level of education
-- Lunch type
-- Test preparation course
-- Math score
-- Reading score
-- Writing score
+For this project, I focused on two columns:
 
-For this project, I focused on two variables:
-
-- **Feature (X):** Reading score
-- **Target (y):** Math score
+- **Reading Score:** Input feature (X)
+- **Math Score:** Target variable (y)
 
 ## Exploratory Data Analysis
 
 Before building the models, I explored the dataset using pandas, NumPy, and Matplotlib.
 
-Some of the things I looked at included:
-- Average and median scores.
-- Score distributions.
-- Relationships between reading, writing, and math scores.
-- Missing values and unique values.
-
-### Visualization 1: Score Distribution
-
-![Score Distribution](images/score-distribution.png)
-
-### Visualization 2: Reading vs. Math Scores
-
-![Reading vs Math](images/reading-vs-math.png)
+I looked at score distributions, averages, medians, missing values, and relationships between the different test scores.
 
 ## Model Development
 
-I built two types of regression models using scikit-learn.
+I experimented with two regression approaches:
 
-### 1. Linear Regression
+**1. Linear Regression**
 
-I started with a basic linear regression model to establish a baseline. The model uses reading scores to predict math scores based on a straight-line relationship.
+Started with a basic linear regression model to establish a baseline and understand how a straight line could be used to predict math scores.
 
-### 2. Polynomial Regression
+**2. Polynomial Regression**
 
-Next, I experimented with polynomial regression to see whether a curved relationship could improve predictions.
+Used `PolynomialFeatures` from scikit-learn to introduce curves into the regression model. I tested polynomial degrees 2 through 6 to see how changing the degree affected performance.
 
-I tested polynomial degrees 2, 3, 4, 5, and 6 using `PolynomialFeatures`.
+All models used the same training and testing split so their results could be compared fairly.
 
-Each model was trained and evaluated using the same training and testing split.
+## Visualizations
+
+### 1. Polynomial Regression (Degree 6)
+
+![figure1](screenshots/figure1.png)
+
+
+
+### 2. Linear Regression
+
+![figure2](screenshots/figure2.png)
+
+
+
+### 3. Linear vs. Polynomial Regression
+
+![figure3](screenshots/figure3.png)
+
+
 
 ## Model Evaluation
 
-I used the following metrics to compare performance:
+I evaluated the models using four common regression metrics:
 
-- **MAE (Mean Absolute Error):** Average absolute difference between predicted and actual scores.
-- **MSE (Mean Squared Error):** Average squared prediction error.
-- **RMSE (Root Mean Squared Error):** Square root of MSE, expressed in the original score units.
-- **R² Score:** Measures how much variation in the target variable is explained by the model.
+- **MAE:** Average absolute prediction error.
+- **MSE:** Average squared prediction error.
+- **RMSE:** Square root of MSE, expressed in the original score units.
+- **R²:** Measures how much variation in math scores is explained by the model.
 
 ### Results
 
@@ -80,30 +77,24 @@ I used the following metrics to compare performance:
 
 Polynomial regression with degree 3 achieved the highest testing R² of approximately 0.5775.
 
-Increasing the polynomial degree beyond 3 did not improve testing performance. In fact, the degree 6 model performed noticeably worse on the test data.
-
-This was a good example of how increasing model complexity doesn't necessarily lead to better predictions.
-
-### Visualization 3: Linear vs. Polynomial Regression
-
-![Linear vs Polynomial Regression](images/regression-comparison.png)
+Interestingly, increasing the degree beyond 3 actually made the testing performance worse. This helped me understand how more complex models can overfit and why a higher training score doesn't necessarily mean better predictions.
 
 ## What I Learned
 
-Through this project, I got hands-on experience with:
+Working through this project helped me get more comfortable with:
 
-- Exploring and preparing datasets using pandas and NumPy.
+- Exploring datasets using pandas and NumPy.
 - Understanding features and target variables.
 - Splitting data into training and testing sets.
-- Building regression models with scikit-learn.
+- Building models with scikit-learn.
 - Using polynomial feature transformations.
-- Making predictions with trained models.
-- Evaluating models using MAE, MSE, RMSE, and R².
+- Making predictions and evaluating model performance.
+- Understanding MAE, MSE, RMSE, and R².
 - Comparing training and testing performance.
-- Understanding overfitting and the effect of model complexity.
-- Automating experiments using Python loops.
+- Recognizing potential overfitting.
+- Using Python loops to automate model experiments.
 
-## Technologies Used
+## Tech Stack
 
 - Python
 - pandas
@@ -119,6 +110,15 @@ Through this project, I got hands-on experience with:
 ├── model.py
 ├── README.md
 └── images/
-    ├── score-distribution.png
-    ├── reading-vs-math.png
-    └── regression-comparison.png
+    ├── polynomial-regression-degree-6.webp
+    ├── linear-regression.webp
+    └── linear-vs-polynomial.webp
+```
+
+## Conclusion
+
+This project gave me a hands-on introduction to machine learning and the process of building, training, and evaluating regression models.
+
+My biggest takeaway was that increasing model complexity doesn't automatically improve performance. Testing different polynomial degrees helped me see the importance of evaluating models on data they haven't seen before.
+
+This is the first project in my Machine Learning Fundamentals repository.
