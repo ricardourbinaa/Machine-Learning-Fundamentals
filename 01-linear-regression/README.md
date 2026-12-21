@@ -39,21 +39,15 @@ All models used the same training and testing split so their results could be co
 
 ### 1. Polynomial Regression (Degree 6)
 
-![figure1](./screenshots/Figure1.png)
-
-
+![Polynomial Regression](./screenshots/Figure_1.png)
 
 ### 2. Linear Regression
 
-![figure2](./screenshots/Figure2.png)
-
-
+![Linear Regression](./screenshots/Figure_2.png)
 
 ### 3. Linear vs. Polynomial Regression
 
-![figure3](./screenshots/Figure3.png)
-
-
+![Model Comparison](./screenshots/Figure_3.png)
 
 ## Model Evaluation
 
