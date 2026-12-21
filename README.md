@@ -9,13 +9,13 @@ I'm using these projects to build a stronger foundation in machine learning whil
 | # | Project | Topics | Status |
 |---|---|---|---|
 | 01 | [Linear Regression](01-linear-regression/) | Linear regression, polynomial regression, model evaluation, overfitting | Completed |
-| 02 | Logistic Regression | Classification, probabilities, decision boundaries | Upcoming |
-| 03 | K-Nearest Neighbors | Distance-based learning, classification, feature scaling | Upcoming |
-| 04 | Decision Trees | Tree-based models, entropy, Gini impurity | Upcoming |
-| 05 | Random Forests | Ensemble learning, feature importance | Upcoming |
-| 06 | Support Vector Machines | Classification, margins, kernels | Upcoming |
-| 07 | Clustering | K-Means, hierarchical clustering, PCA | Upcoming |
-| 08 | Neural Networks | Perceptrons, activation functions, backpropagation, PyTorch | Upcoming |
+| 02 | [Logistic Regression](02-logistic-regression/) | Classification, probabilities, decision boundaries | Upcoming |
+| 03 | [K-Nearest Neighbors](03-k-nearest-neighbors/) | Distance-based learning, classification, feature scaling | Upcoming |
+| 04 | [Decision Trees](04-decision-trees/) | Tree-based models, entropy, Gini impurity | Upcoming |
+| 05 | [Random Forests](05-random-forest/) | Ensemble learning, feature importance | Upcoming |
+| 06 | [Support Vector Machines](06-support-vector-machines/) | Classification, margins, kernels | Upcoming |
+| 07 | [Clustering](07-clustering/) | K-Means, hierarchical clustering, PCA | Upcoming |
+| 08 | [Neural Networks](08-neural-networks/) | Perceptrons, activation functions, backpropagation, PyTorch | Upcoming |
 
 ## Technologies
 
