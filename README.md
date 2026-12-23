@@ -9,7 +9,7 @@ I'm using these projects to build a stronger foundation in machine learning whil
 | # | Project | Topics | Status |
 |---|---|---|---|
 | 01 | [Linear Regression](01-linear-regression/) | Linear regression, polynomial regression, model evaluation, overfitting | Completed |
-| 02 | [Logistic Regression](02-logistic-regression/) | Classification, probabilities, decision boundaries | Upcoming |
+| 02 | [Logistic Regression](02-logistic-regression/) | Classification, probabilities, decision boundaries | Completed |
 | 03 | [K-Nearest Neighbors](03-k-nearest-neighbors/) | Distance-based learning, classification, feature scaling | Upcoming |
 | 04 | [Decision Trees](04-decision-trees/) | Tree-based models, entropy, Gini impurity | Upcoming |
 | 05 | [Random Forests](05-random-forest/) | Ensemble learning, feature importance | Upcoming |
