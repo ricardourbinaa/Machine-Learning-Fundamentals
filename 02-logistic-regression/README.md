@@ -4,89 +4,97 @@
 
 This project explores logistic regression, a supervised machine learning algorithm used for binary classification.
 
-Using the Students Performance dataset, I built models to predict whether a student would pass a math test based on their reading and writing scores.
+Using the Students Performance dataset, I built two models to predict whether a student would pass a math test based on their reading and writing scores.
 
-The goal was to understand how logistic regression works, evaluate its performance, and compare models using different features.
+The main goal was to understand how logistic regression works, experiment with different input features, and evaluate how well the models performed.
 
 ## Dataset
 
-**Dataset:** Students Performance
+The project uses the Students Performance dataset, containing 1,000 student records.
 
-- 1,000 student records
-- 8 original columns
-- Academic scores in math, reading, and writing
-- Additional demographic and educational information
-
-The dataset was used to create a binary target variable:
+I created a new binary target variable using math scores:
 
 - `1` = Passed (math score >= 70)
 - `0` = Did not pass (math score < 70)
 
-The 70-point cutoff was selected for this project.
+The 70-point cutoff was selected for this project to turn the math scores into a binary classification problem. It is not intended to represent an official passing standard.
 
 ## Models
 
-I trained and compared two logistic regression models.
+I trained and compared two logistic regression models using an 80/20 train-test split.
 
 ### Model 1: Reading Score
 
-- Input: Reading score
-- Target: Pass/fail status
-- Test accuracy: 77.0%
-- Cross-validation accuracy: 80.2%
-- ROC AUC: 0.849
+Used reading score as the only input feature to predict whether a student passed the math test.
 
-### Model 2: Reading + Writing Scores
+### Model 2: Reading and Writing Scores
 
-- Inputs: Reading score and writing score
-- Target: Pass/fail status
-- Test accuracy: 75.5%
-- Cross-validation accuracy: 79.5%
-- ROC AUC: 0.847
+Used both reading and writing scores to see whether adding another academic feature improved predictions.
 
-Both models used an 80/20 train-test split with stratified sampling and `random_state=42`.
+Both models used stratified sampling and the same random state to keep the train-test split consistent.
+
+## Results
+
+| Evaluation Metric | Model 1 | Model 2 |
+|---|---:|---:|
+| Training Accuracy | 81.0% | 79.88% |
+| Testing Accuracy | 77.0% | 75.5% |
+| Cross-Validation Accuracy | 80.2% | 79.5% |
+| ROC AUC | 0.849 | 0.847 |
+
+Cross-validation was performed using 5 folds on the training data.
 
 ## Visualizations
 
 ### 1. Pass/Fail Distribution
 
-![Pass Fail Distribution](./screenshots/lg1.png)
+Shows the number of students who passed and did not pass based on the selected 70-point cutoff.
 
-### 2. Sigmoid Curve
+![Pass Fail Distribution](./screenshots/lgr1.png)
 
-![Sigmoid Curve](./screenshots/lg2.png)
+### 2. Reading Score vs. Math Test Outcome
 
-### 3. ROC Curve - Model 1
+Explores the relationship between reading scores and the binary math test outcome.
 
-![ROC Curve Model 1](./screenshots/lg3.png)
+![Reading Score vs Math Outcome](./screenshots/lgr2.png)
+
+### 3. Logistic Regression Sigmoid Curve
+
+Visualizes how the model's predicted probability of passing changes as reading scores increase. The dashed line represents the default 0.5 classification threshold.
+
+![Sigmoid Curve](./screenshots/lgr3.png)
 
 ### 4. ROC Curve Comparison
 
-![ROC Curve Comparison](./screenshots/lg4.png)
+Compares both models across different classification thresholds. The AUC values summarize how well each model distinguishes between students who passed and those who did not.
 
-## Model Evaluation
+![ROC Curve Comparison](./screenshots/lgr4.png)
 
-I evaluated the models using several classification metrics:
+## Key Takeaways
 
-- **Accuracy:** Percentage of correct predictions.
-- **Precision:** How many predicted passes were actually passes.
-- **Recall:** How many actual passes the model correctly identified.
-- **F1-score:** Balance between precision and recall.
-- **Confusion Matrix:** Breakdown of correct and incorrect predictions.
-- **Cross-validation:** Evaluates model performance across multiple data splits.
-- **ROC-AUC:** Measures how well the model distinguishes between the two classes across classification thresholds.
+- Reading scores alone provided useful information for predicting math test outcomes.
+- Adding writing scores did not meaningfully improve model performance.
+- Model 1 achieved slightly higher testing accuracy, cross-validation accuracy, and ROC AUC.
+- Both models performed better than the majority-class baseline of 59.1% accuracy.
+- The training and testing accuracy gaps were relatively small, with no obvious signs of severe overfitting.
 
-## Key Findings
+One takeaway from this experiment was that adding more features does not automatically make a model better.
 
-- Reading scores alone provided useful information for predicting math performance.
-- Adding writing scores did not improve performance in this experiment.
-- Model 1 achieved a slightly higher accuracy and ROC-AUC than Model 2.
-- Both models performed better than the majority-class baseline accuracy of 59.1%.
-- Cross-validation results were relatively consistent across the five folds.
+## Concepts Practiced
 
-The difference between the models was small, so these results do not establish that reading scores are universally better predictors than writing scores.
+- Logistic Regression
+- Binary Classification
+- Feature Selection
+- Train-Test Splitting
+- Sigmoid Function
+- Model Coefficients and Intercepts
+- Probability Predictions
+- Confusion Matrices
+- Precision, Recall, and F1-Score
+- Cross-Validation
+- ROC Curves and AUC
 
-## Technologies Used
+## Tools & Libraries
 
 - Python
 - Pandas
@@ -96,16 +104,13 @@ The difference between the models was small, so these results do not establish t
 - Scikit-learn
 - Jupyter Notebook
 
-## Concepts Practiced
+## Future Improvements
 
-- Logistic Regression
-- Binary Classification
-- Train-Test Splitting
-- Feature Selection
-- Sigmoid Function
-- Model Coefficients and Intercepts
-- Probability Predictions
-- Confusion Matrices
-- Precision, Recall, and F1-score
-- Cross-Validation
-- ROC Curves and AUC
+- Experiment with different classification thresholds.
+- Compare logistic regression with other classification algorithms.
+- Explore additional features.
+- Evaluate models on other datasets.
+
+## Author
+
+**Ricardo Urbina**
