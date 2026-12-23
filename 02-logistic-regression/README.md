@@ -6,11 +6,11 @@ This project explores logistic regression, a supervised machine learning algorit
 
 Using the Students Performance dataset, I built two models to predict whether a student would pass a math test based on their reading and writing scores.
 
-The main goal was to understand how logistic regression works, experiment with different input features, and evaluate how well the models performed.
+The goal was to understand how logistic regression works, experiment with different input features, and evaluate how well the models performed.
 
 ## Dataset
 
-The project uses the Students Performance dataset, containing 1,000 student records.
+The project uses the Students Performance dataset, containing 1,000 student records and 8 original columns.
 
 I created a new binary target variable using math scores:
 
@@ -46,29 +46,47 @@ Cross-validation was performed using 5 folds on the training data.
 
 ## Visualizations
 
-### 1. Pass/Fail Distribution
+### 1. Reading Score vs. Math Test Outcome
 
-Shows the number of students who passed and did not pass based on the selected 70-point cutoff.
+A scatterplot exploring how reading scores relate to whether a student passed or failed the math test.
 
-![Pass Fail Distribution](./screenshots/lgr1.png)
+![Reading Score vs Math Outcome](<./screenshots/lgr1.png>)
 
-### 2. Reading Score vs. Math Test Outcome
+### 2. Distribution of Math Test Results
 
-Explores the relationship between reading scores and the binary math test outcome.
+A countplot showing how many students passed and failed using the 70-point cutoff.
 
-![Reading Score vs Math Outcome](./screenshots/lgr2.png)
+![Pass Fail Distribution](<./screenshots/lgr2.png>)
 
 ### 3. Logistic Regression Sigmoid Curve
 
-Visualizes how the model's predicted probability of passing changes as reading scores increase. The dashed line represents the default 0.5 classification threshold.
+Visualizes the predicted probability of passing as reading scores increase. The dashed horizontal line represents the default 0.5 classification threshold.
 
-![Sigmoid Curve](./screenshots/lgr3.png)
+![Sigmoid Curve](<./screenshots/lgr3.png>)
 
-### 4. ROC Curve Comparison
+### 4. ROC Curve - Model 1
 
-Compares both models across different classification thresholds. The AUC values summarize how well each model distinguishes between students who passed and those who did not.
+Shows the performance of the first model, which uses reading score alone. The AUC summarizes how well the model distinguishes between students who passed and failed across different classification thresholds.
 
-![ROC Curve Comparison](./screenshots/lgr4.png)
+![Model 1 ROC Curve](<./screenshots/lgr4.png>)
+
+### 5. ROC Curve - Model 2
+
+Shows the performance of the second model, which uses both reading and writing scores. This allows us to compare whether adding another feature improves classification performance.
+
+![Model 2 ROC Curve](<./screenshots/lgr5.png>)
+
+## Model Evaluation
+
+I evaluated the models using several classification metrics:
+
+- **Accuracy:** Percentage of correct predictions.
+- **Precision:** How many predicted passes were actually passes.
+- **Recall:** How many actual passes the model correctly identified.
+- **F1-Score:** Balance between precision and recall.
+- **Confusion Matrix:** Breakdown of correct and incorrect predictions.
+- **Cross-Validation:** Evaluates model performance across multiple data splits.
+- **ROC-AUC:** Measures how well the model distinguishes between the two classes across different classification thresholds.
 
 ## Key Takeaways
 
