@@ -1,11 +1,23 @@
+## Exploratory Data Analysis
+
+Before building the model, I explored the three exam score variables to understand their distributions and relationships.
+
+### Score Distributions
+
+![Score Distributions](screenshots/lr1.png)
+
+The three score distributions are fairly similar, with most students scoring between 60 and 80.
+
+### Relationships Between Scores
+
+![Math vs Reading](screenshots/lr2.png)
+
+Math and reading scores have a strong positive correlation of **0.818**.
+
+![Math vs Writing](screenshots/lr3.png)
+
+Math and writing scores also have a strong positive correlation of **0.803**.
 # Linear Regression & Polynomial Regression
-
-## Overview
-
-My first machine learning project! I used Python and scikit-learn to explore linear regression and polynomial regression by predicting students' math scores based on their reading scores.
-
-The main goal was to understand how regression models work, how to evaluate their performance, and whether increasing model complexity actually improves predictions.
-
 ## Dataset
 
 The dataset contains 1,000 student records with information about their demographics, education background, and test scores.
