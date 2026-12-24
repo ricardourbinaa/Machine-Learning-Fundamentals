@@ -122,13 +122,6 @@ One takeaway from this experiment was that adding more features does not automat
 - Scikit-learn
 - Jupyter Notebook
 
-## Future Improvements
-
-- Experiment with different classification thresholds.
-- Compare logistic regression with other classification algorithms.
-- Explore additional features.
-- Evaluate models on other datasets.
-
 ## Author
 
 **Ricardo Urbina**
