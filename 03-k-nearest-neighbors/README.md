@@ -55,7 +55,7 @@ Radius, perimeter, and area measurements show strong positive correlations, sugg
 
 ![Texture Distribution](<./screenshots/bc6.png>)
 
-![Smoothness Distribution](/<.screenshots/bc7.png)
+![Smoothness Distribution](<./screenshots/bc7.png>)
 
 The distributions show that individual measurements differ in how clearly they distinguish between benign and malignant samples.
 
