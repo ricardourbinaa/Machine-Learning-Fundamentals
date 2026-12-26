@@ -51,7 +51,7 @@ Radius, perimeter, and area measurements show strong positive correlations, sugg
 
 ### Feature Distributions
 
-![Radius Distribution](/<.screenshots/bc5.png)
+![Radius Distribution](<./screenshots/bc5.png>)
 
 ![Texture Distribution](/<.screenshots/bc6.png)
 
