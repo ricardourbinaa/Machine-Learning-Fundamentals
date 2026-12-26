@@ -45,7 +45,7 @@ Radius, perimeter, and area measurements show noticeably higher median values fo
 
 ### Feature Correlations
 
-![Correlation Heatmap](/<.screenshots/bc4.png)
+![Correlation Heatmap](<./screenshots/bc4.png>)
 
 Radius, perimeter, and area measurements show strong positive correlations, suggesting some features contain overlapping information.
 
