@@ -39,7 +39,7 @@ Malignant samples generally have larger mean radius values, although there is ov
 
 ### Feature Comparisons
 
-![Feature Boxplots](screenshots/bc3.png)
+![Feature Boxplots](/<.screenshots/bc3.png)
 
 Radius, perimeter, and area measurements show noticeably higher median values for malignant samples.
 
