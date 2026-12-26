@@ -33,7 +33,7 @@ The dataset contains more benign than malignant samples, with benign cases repre
 
 ### Radius vs. Texture
 
-![Radius vs Texture](screenshots/bc2.png)
+![Radius vs Texture](/<.screenshots/bc2.png)
 
 Malignant samples generally have larger mean radius values, although there is overlap between the two groups.
 
