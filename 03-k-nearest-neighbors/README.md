@@ -27,7 +27,7 @@ Explored the Breast Cancer Wisconsin (Diagnostic) dataset using Python to unders
 
 ### Diagnosis Distribution
 
-![Diagnosis Distribution](/<.screenshots/bc1.png)
+![Diagnosis Distribution](/<.screenshots/bc1.png>)
 
 The dataset contains more benign than malignant samples, with benign cases representing 62.7% of observations.
 
